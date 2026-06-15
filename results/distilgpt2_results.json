@@ -1,0 +1,548 @@
+{
+  "model": "distilgpt2",
+  "hardware_bandwidth_gbps": 89.6,
+  "total_params": 81912576,
+  "total_weight_bytes": 327650304,
+  "total_weight_gb": 0.327650304,
+  "layers": [
+    {
+      "name": "transformer.wte.weight",
+      "weight_bytes": 154389504,
+      "flops_per_token": 77194752,
+      "params": 38597376
+    },
+    {
+      "name": "transformer.wpe.weight",
+      "weight_bytes": 3145728,
+      "flops_per_token": 1572864,
+      "params": 786432
+    },
+    {
+      "name": "transformer.h.0.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.0.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.0.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.0.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.0.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.0.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.0.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.0.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.0.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.0.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.0.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.0.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.1.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.1.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.1.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.1.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.1.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.1.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.1.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.2.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.2.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.2.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.2.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.2.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.2.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.2.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.3.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.3.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.3.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.3.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.3.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.3.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.3.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.4.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.4.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.4.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.4.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.4.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.4.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.4.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.ln_1.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.ln_1.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.attn.c_attn.weight",
+      "weight_bytes": 7077888,
+      "flops_per_token": 3538944,
+      "params": 1769472
+    },
+    {
+      "name": "transformer.h.5.attn.c_attn.bias",
+      "weight_bytes": 9216,
+      "flops_per_token": 4608,
+      "params": 2304
+    },
+    {
+      "name": "transformer.h.5.attn.c_proj.weight",
+      "weight_bytes": 2359296,
+      "flops_per_token": 1179648,
+      "params": 589824
+    },
+    {
+      "name": "transformer.h.5.attn.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.ln_2.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.ln_2.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.h.5.mlp.c_fc.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.5.mlp.c_fc.bias",
+      "weight_bytes": 12288,
+      "flops_per_token": 6144,
+      "params": 3072
+    },
+    {
+      "name": "transformer.h.5.mlp.c_proj.weight",
+      "weight_bytes": 9437184,
+      "flops_per_token": 4718592,
+      "params": 2359296
+    },
+    {
+      "name": "transformer.h.5.mlp.c_proj.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.ln_f.weight",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    },
+    {
+      "name": "transformer.ln_f.bias",
+      "weight_bytes": 3072,
+      "flops_per_token": 1536,
+      "params": 768
+    }
+  ],
+  "results": [
+    {
+      "method_name": "baseline",
+      "effective_weight_bytes": 327650304,
+      "useful_flops": 163825152,
+      "R": 0.5,
+      "speedup_vs_baseline": 1.0,
+      "description": "Standard autoregressive decode, batch=1. Every weight read once.",
+      "notes": ""
+    },
+    {
+      "method_name": "quantization_16bit",
+      "effective_weight_bytes": 163825152,
+      "useful_flops": 163825152,
+      "R": 1.0,
+      "speedup_vs_baseline": 2.0,
+      "description": "16-bit quantization. Same FLOPs, fewer bytes, but R unchanged relative to the quantized byte count.",
+      "notes": "R is HIGHER than baseline because FLOPs are unchanged but bytes are smaller. However, this is misleading: the bottleneck is total DRAM transfer time, not R itself. The 16-bit model is 2.0x smaller (faster to load) but each byte is still read exactly once. The speedup is real but it's a DATA SIZE reduction, not a REUSE increase."
+    },
+    {
+      "method_name": "quantization_8bit",
+      "effective_weight_bytes": 81912576,
+      "useful_flops": 163825152,
+      "R": 2.0,
+      "speedup_vs_baseline": 4.0,
+      "description": "8-bit quantization. Same FLOPs, fewer bytes, but R unchanged relative to the quantized byte count.",
+      "notes": "R is HIGHER than baseline because FLOPs are unchanged but bytes are smaller. However, this is misleading: the bottleneck is total DRAM transfer time, not R itself. The 8-bit model is 4.0x smaller (faster to load) but each byte is still read exactly once. The speedup is real but it's a DATA SIZE reduction, not a REUSE increase."
+    },
+    {
+      "method_name": "quantization_4bit",
+      "effective_weight_bytes": 40956288,
+      "useful_flops": 163825152,
+      "R": 4.0,
+      "speedup_vs_baseline": 8.0,
+      "description": "4-bit quantization. Same FLOPs, fewer bytes, but R unchanged relative to the quantized byte count.",
+      "notes": "R is HIGHER than baseline because FLOPs are unchanged but bytes are smaller. However, this is misleading: the bottleneck is total DRAM transfer time, not R itself. The 4-bit model is 8.0x smaller (faster to load) but each byte is still read exactly once. The speedup is real but it's a DATA SIZE reduction, not a REUSE increase."
+    },
+    {
+      "method_name": "weight_sharing_2x",
+      "effective_weight_bytes": 163825152,
+      "useful_flops": 163825152,
+      "R": 1.0,
+      "speedup_vs_baseline": 2.0,
+      "description": "Weights shared across 2 layers (e.g., ALBERT). Each byte used 2 times.",
+      "notes": "This is a TRUE R>1 method: the same bytes are reused for multiple layers' worth of computation."
+    },
+    {
+      "method_name": "speculative_decoding(p=0.7)",
+      "effective_weight_bytes": 86223764,
+      "useful_flops": 163825152,
+      "R": 1.8999999981687794,
+      "speedup_vs_baseline": 3.8,
+      "description": "Speculative decoding with K=4 draft tokens, accept rate=0.7. Weights read once per 3.8 tokens on average.",
+      "notes": "True R>1: each weight read produces computation for 3.8 tokens. R \u2248 1.9 (vs baseline R\u22480.5)."
+    },
+    {
+      "method_name": "mtp(K=4)",
+      "effective_weight_bytes": 81912576,
+      "useful_flops": 163825152,
+      "R": 2.0,
+      "speedup_vs_baseline": 4,
+      "description": "Multi-Token Prediction: K=4 tokens per forward pass.",
+      "notes": "True R>1: each weight read produces K tokens worth of computation. R \u2248 4.0x baseline."
+    },
+    {
+      "method_name": "batch_8",
+      "effective_weight_bytes": 40956288,
+      "useful_flops": 163825152,
+      "R": 4.0,
+      "speedup_vs_baseline": 8,
+      "description": "Batch processing 8 sequences. Each weight read amortized over 8 tokens.",
+      "notes": "True R>1: the same bytes produce computation for 8 different inputs. Only applicable in serving scenarios, not single-user local inference."
+    },
+    {
+      "method_name": "early_exit(50%_layers_70%_tokens)",
+      "effective_weight_bytes": 212972697,
+      "useful_flops": 106486348,
+      "R": 0.5,
+      "speedup_vs_baseline": 1.5384615384615383,
+      "description": "Early exit: 70% of tokens skip 50% of layers.",
+      "notes": "Conditional R>1: effective R is 1.0x baseline because some tokens use fewer weights. Note: R per easy token = R_baseline (they read fewer bytes AND do fewer FLOPs). The bandwidth saving is real (1.5x) but comes from reading FEWER bytes, not reusing them MORE."
+    }
+  ]
+}
